@@ -1,10 +1,8 @@
 from langchain.chat_models import init_chat_model
 from langchain_core.prompts import PromptTemplate
-apiKey="gsk_................................................" #enter groq api key here
 model=init_chat_model(
-model="llama-3.3-70b-versatile",
-model_provider="groq",
-api_key=apiKey
+model="llama-3.1:latest",
+model_provider="ollama"
 )
 openEndedPromptTemplate=PromptTemplate(
 input_variables=["role","subject","topic","plagarism","grammar","audience"],
